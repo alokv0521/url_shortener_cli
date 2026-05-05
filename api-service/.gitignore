@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+tenmp_main.py
